@@ -69,6 +69,17 @@ Computer Engineer with a *T-Shaped* mindset: strong foundation from low-level sy
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 
 ---
+### `$ cat architecture.mmd`
+
+```mermaid
+flowchart LR
+    A[Requirements & Data] --> B[ERD / UML & System Design]
+    B --> C[Backend Core<br/>FastAPI · Laravel · Node.js]
+    C <--> D[(PostgreSQL · MySQL<br/>MongoDB)]
+    C <--> E[Frontend & Mobile<br/>React · Flutter · PWA]
+    C --> F[QA, Security &<br/>Technical Support]
+    F --> G[Debian · Docker ·<br/>Cloudflare CI/CD]
+```
 
 ### 📊 GitHub Activity
 
@@ -102,6 +113,8 @@ Computer Engineer with a *T-Shaped* mindset: strong foundation from low-level sy
   </circle>
 
   <!-- Texto de cierre -->
-  <text x="615" y="69" text-anchor="middle" fill="#f3e8ff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="600" letter-spacing="0.4">
+   <!-- <text x="615" y="69" text-anchor="middle" fill="#f3e8ff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="600" letter-spacing="0.4">
     Running on Debian  •  Backend, DevOps &amp; Technical Support
-  </text>
+  </text> -->
+
+debian@danijdev:~\$ echo "Backend · Systems Architecture · DevOps · Technical Support"
