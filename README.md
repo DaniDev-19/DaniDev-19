@@ -114,4 +114,6 @@ flowchart LR
     Running on Debian  •  Backend, DevOps &amp; Technical Support
   </text> -->
 
+ <img src="./footer.svg" alt="Jesus Daniel Banner" width="100%" />
+ 
 debian@danijdev:~\$ echo "Backend · Systems Architecture · DevOps · Technical Support"
