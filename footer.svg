@@ -1,0 +1,9 @@
+<!-- Indicador de estado estilo servidor/sistema -->
+  <circle cx="365" cy="64" r="5" fill="#34d399">
+    <animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Texto de cierre -->
+  <text x="615" y="69" text-anchor="middle" fill="#f3e8ff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="600" letter-spacing="0.4">
+    Running on Debian  •  Backend, DevOps &amp; Technical Support
+  </text>
