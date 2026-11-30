@@ -74,7 +74,7 @@ Computer Engineer with a *T-Shaped* mindset: strong foundation from low-level sy
 ```mermaid
 flowchart LR
     A[Requirements & Data] --> B[ERD / UML & System Design]
-    B --> C[Backend Core<br/>FastAPI · Laravel · Node.js]
+    B --> C[Backend Core<br/>FastAPI · Laravel · Node.js · C# - Rust ]
     C <--> D[(PostgreSQL · MySQL<br/>MongoDB)]
     C <--> E[Frontend & Mobile<br/>React · Flutter · PWA]
     C --> F[QA, Security &<br/>Technical Support]
