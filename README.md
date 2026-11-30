@@ -107,10 +107,7 @@ flowchart LR
 
 ---
 
-<!-- Indicador de estado estilo servidor/sistema -->
-  <circle cx="405" cy="64" r="5" fill="#34d399">
-    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite" />
-  </circle>
+![Status](https://img.shields.io/badge/●_SYSTEM_ONLINE-09090b?style=flat-square&labelColor=09090b&color=10b981)
 
   <!-- Texto de cierre -->
    <!-- <text x="615" y="69" text-anchor="middle" fill="#f3e8ff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="600" letter-spacing="0.4">
