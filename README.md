@@ -34,6 +34,7 @@ Computer Engineer with a *T-Shaped* mindset: strong foundation from low-level sy
 **DevOps, Cloud & Networking:**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
@@ -77,3 +78,30 @@ Computer Engineer with a *T-Shaped* mindset: strong foundation from low-level sy
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DaniDev-19&theme=dracula" width="49%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=DaniDev-19&theme=dracula" width="49%" />
 </div>
+
+---
+
+### 🏗️ Featured Systems & Engineering Highlights
+
+- **SICIC-INSAI V2.0** — *Offline-First Field Inspection & Control System*
+  - Evolved architecture built with **React, Node.js, Express, Prisma, and PostgreSQL**. Engineered for multi-tenant isolation, offline data synchronization, JWT/2FA authentication, RBAC, and immutable audit trails for field operations.
+- **SICIC-INSAI V1.0** — *Phytosanitary Management Foundation*
+  - Initial modular architecture (`InsaiFrontend` & `InsaiBackend`) designed to digitize institutional workflows and establish the core domain logic for agricultural health inspections.
+- **Servicios Médicos (Yutong)** — *Enterprise Healthcare & Clinical Management Backend*
+  - Backend service architecture developed to streamline medical consultations, patient records, and institutional healthcare workflows.
+- **ViveresApp** — *Self-Hosted POS, Billing & Inventory System*
+  - Commercial management software featuring real-time inventory control, sales analytics, local persistence, and 80mm thermal receipt printer integration.
+- **Zymtaxis Tech Solutions & Acacode** — *Infrastructure, Networking & Tech Mentorship*
+  - Operating on **Debian** as primary engineering environment. Hands-on server deployments, local network architecture, and full-stack web development training from low-level fundamentals to modern agile workflows.
+
+---
+
+<!-- Indicador de estado estilo servidor/sistema -->
+  <circle cx="405" cy="64" r="5" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Texto de cierre -->
+  <text x="615" y="69" text-anchor="middle" fill="#f3e8ff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="600" letter-spacing="0.4">
+    Running on Debian  •  Backend, DevOps &amp; Technical Support
+  </text>
